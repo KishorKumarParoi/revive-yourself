@@ -41,6 +41,7 @@ const HackerTerminal = () => {
   • metrics   : Production benchmarks (<0.5ms SIMD, 35M+ Lakehouse)
   • exp       : Career timeline (phi0.ai, Samsung AI Core, kepi.ai, foodpanda)
   • projects  : Production architectures list (Zomato, Anime, KoomAI)
+  • certs     : 34 Verified Credentials & Top 10 Picks (certificate.kishor.tech)
   • journey   : 38-Module AI Engineering Master Curriculum & Platform Governance
   • skills    : Technical competencies matrix & low-level frameworks
   • macos     : Launch macOS Sequoia interactive desktop (macos.kishor.tech)
@@ -207,6 +208,23 @@ Competitive: Codeforces Rank 232 Div-2 (Blue Coder) • 5★ CodeChef • 1000+ 
         setInputVal('')
         return
 
+      case 'certs':
+      case 'certificates':
+      case 'cert':
+        newHistory.push({
+          type: 'output',
+          text: `🎓 34 VERIFIED CREDENTIALS (1,172.5 AUDITED HOURS):
+  • Vault Portal : https://certificate.kishor.tech (Search, Inline PDF & Udemy Verification)
+  • Pick #01     : AI FDE: Forward Deployed Engineer & Agentic Architect (21.5h — UC-43d06745)
+  • Pick #02     : AI Engineer Production Track: LLMs & Agents at Scale (18.5h — UC-6ad5264d)
+  • Pick #03     : AI Engineer Agentic Track: The Complete Agent & MCP Course (21h — UC-3fd40475)
+  • Pick #04     : AI Engineer Core Track: LLM, RAG, QLoRA, Agents (33.5h — UC-dfe1d249)
+  • Pick #05     : AI Security Bootcamp: Guardrails & LLM Gateways (82h — UC-94de281b)
+  • Pick #06     : Complete MCP Bootcamp: Next-Gen Agents with MCP (14.5h — UC-52eafb0d)
+  • Pick #07-#10 : Agentic AI LangGraph (45.5h), LLMOps (30h), Big Data GCP+Azure (74h), GCP Architect (33.5h)`,
+        })
+        break
+
       case 'contact':
         newHistory.push({
           type: 'output',
@@ -255,7 +273,7 @@ Competitive: Codeforces Rank 232 Div-2 (Blue Coder) • 5★ CodeChef • 1000+ 
     }
   }, [history])
 
-  const quickCommands = ['whoami', 'dossier', 'macos', 'main', 'koom', 'metrics', 'projects', 'journey', 'contact', 'clear']
+  const quickCommands = ['whoami', 'certs', 'dossier', 'macos', 'main', 'koom', 'metrics', 'projects', 'journey', 'contact', 'clear']
 
   return (
     <section id="terminal" className="relative w-full py-20 px-4 sm:px-6 lg:px-8 bg-[#020205] overflow-hidden">

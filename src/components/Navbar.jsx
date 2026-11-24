@@ -103,6 +103,16 @@ const Navbar = () => {
           {/* Quick External Portals (Visible on wide screens) */}
           <div className="hidden 2xl:flex items-center gap-1.5">
             <a
+              href="https://certificate.kishor.tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/40 border border-emerald-500/40 text-emerald-300 text-xs font-mono font-semibold transition whitespace-nowrap"
+              title="Launch 34 Verified Certificates & PDF Vault (certificate.kishor.tech)"
+            >
+              <span>🎓</span>
+              <span>34 Certs</span>
+            </a>
+            <a
               href="https://kishor.tech"
               target="_blank"
               rel="noopener noreferrer"
@@ -215,7 +225,16 @@ const Navbar = () => {
             <span className="text-[10px] font-mono text-emerald-400 uppercase tracking-widest block mb-2">
               Digital Ecosystem Portals:
             </span>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+              <a
+                href="https://certificate.kishor.tech"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-2.5 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono flex items-center justify-between hover:bg-emerald-500/20 transition"
+              >
+                <span>🎓 34 Certs</span>
+                <ExternalLink className="size-3" />
+              </a>
               <a
                 href="https://kishor.tech"
                 target="_blank"

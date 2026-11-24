@@ -7,11 +7,21 @@ export const navLinks = [
   { id: 6, name: "AI Journey", href: "#journey" },
   { id: 7, name: "Experience", href: "#experience" },
   { id: 8, name: "Dossier // CV", href: "#dossier" },
-  { id: 9, name: "Skills Matrix", href: "#skills" },
-  { id: 10, name: "Uplink", href: "#contact" },
+  { id: 9, name: "34 Certs", href: "#certifications" },
+  { id: 10, name: "Skills Matrix", href: "#skills" },
+  { id: 11, name: "Uplink", href: "#contact" },
 ];
 
 export const ecosystemPortals = [
+  {
+    id: "certs",
+    name: "certificate.kishor.tech",
+    label: "34 Verified Credentials",
+    sublabel: "1,172.5 Hours • Inline PDFs & Udemy Links",
+    href: "https://certificate.kishor.tech",
+    icon: "🎓",
+    description: "Searchable vault of 34 audited Udemy credentials with instant PDF previews & verification.",
+  },
   {
     id: "main",
     name: "kishor.tech",
@@ -19,7 +29,16 @@ export const ecosystemPortals = [
     sublabel: "Vintage Layout & Sub-35ms RAG",
     href: "https://kishor.tech",
     icon: "🏛️",
-    description: "Minimalist academic portfolio showcasing 38-module curriculum & sub-35ms RAG.",
+    description: "Minimalist academic portfolio with Nexus AI visitor chatbot & sub-35ms RAG.",
+  },
+  {
+    id: "aisoln",
+    name: "aisoln.biz",
+    label: "Omnichannel AI Solutions",
+    sublabel: "Sub-500ms Voice & Chat SaaS",
+    href: "https://aisoln.biz",
+    icon: "📞",
+    description: "Founding AI Architect at Omnichannel AI Solutions across 6 commercial verticals.",
   },
   {
     id: "macos",
@@ -50,12 +69,135 @@ export const ecosystemPortals = [
   },
 ];
 
+export const certificationsShowcase = [
+  {
+    id: "ai-fde",
+    rank: 1,
+    slug: "ai-fde",
+    category: "Agentic AI & MCP",
+    title: "AI FDE: The Forward Deployed Engineer & Agentic AI Architect",
+    instructor: "Ed Donner",
+    hours: "21.5 hrs",
+    credentialId: "UC-43d06745-1f01-4459-8c70-a40fbe32da9a",
+    verifyUrl: "https://ude.my/UC-43d06745-1f01-4459-8c70-a40fbe32da9a",
+    summary: "Production forward-deployed AI architecture, enterprise eval loops, and multi-agent delivery."
+  },
+  {
+    id: "ai-production",
+    rank: 2,
+    slug: "ai-production",
+    category: "MLOps & LLMOps",
+    title: "AI Engineer Production Track: Deploy LLMs & Agents at Scale",
+    instructor: "Ed Donner, Ligency",
+    hours: "18.5 hrs",
+    credentialId: "UC-6ad5264d-f7e6-4dd4-a979-ac15d67d1c52",
+    verifyUrl: "https://ude.my/UC-6ad5264d-f7e6-4dd4-a979-ac15d67d1c52",
+    summary: "Cloud deployment on AWS Bedrock, GCP, Azure, Terraform, Docker & cost guardrails."
+  },
+  {
+    id: "ai-agentic",
+    rank: 3,
+    slug: "ai-agentic",
+    category: "Agentic AI & MCP",
+    title: "AI Engineer Agentic Track: The Complete Agent & MCP Course",
+    instructor: "Ed Donner, Ligency",
+    hours: "21 hrs",
+    credentialId: "UC-3fd40475-7c50-4646-a07b-22c820c0c7cf",
+    verifyUrl: "https://ude.my/UC-3fd40475-7c50-4646-a07b-22c820c0c7cf",
+    summary: "Autonomous agent orchestration spanning CrewAI, AutoGen, LangGraph, and MCP servers."
+  },
+  {
+    id: "ai-engineer-core",
+    rank: 4,
+    slug: "ai-engineer-core",
+    category: "Agentic AI & MCP",
+    title: "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents",
+    instructor: "Ed Donner, Ligency",
+    hours: "33.5 hrs",
+    credentialId: "UC-dfe1d249-4eef-4eee-a46b-f5a41fa62f4d",
+    verifyUrl: "https://ude.my/UC-dfe1d249-4eef-4eee-a46b-f5a41fa62f4d",
+    summary: "Transformer internals, Hybrid RAG pipelines, QLoRA PEFT fine-tuning & autonomous agents."
+  },
+  {
+    id: "ai-security",
+    rank: 5,
+    slug: "ai-security",
+    category: "MLOps & LLMOps",
+    title: "AI Security Bootcamp: Guardrails, LLM Gateways & Observability",
+    instructor: "Krish Naik, Sudhanshu Gusain, KRISHAI",
+    hours: "82 hrs",
+    credentialId: "UC-94de281b-bb9d-4a38-b244-c80d2d6b849b",
+    verifyUrl: "https://ude.my/UC-94de281b-bb9d-4a38-b244-c80d2d6b849b",
+    summary: "Zero-trust LLM guardrails, injection firewalls, gateway governance & red-teaming."
+  },
+  {
+    id: "mcp",
+    rank: 6,
+    slug: "mcp",
+    category: "Agentic AI & MCP",
+    title: "Complete MCP Bootcamp: Build Next-Gen AI Agents with MCP",
+    instructor: "KRISHAI Technologies, DS with Bappy",
+    hours: "14.5 hrs",
+    credentialId: "UC-52eafb0d-5232-4424-83bf-142bb74209c7",
+    verifyUrl: "https://ude.my/UC-52eafb0d-5232-4424-83bf-142bb74209c7",
+    summary: "FastMCP tool sandboxing, stdio/SSE/Streamable HTTP transports & production bridges."
+  },
+  {
+    id: "agentic-ai",
+    rank: 7,
+    slug: "agentic-ai",
+    category: "Agentic AI & MCP",
+    title: "Complete Agentic AI Bootcamp With LangGraph and Langchain",
+    instructor: "Krish Naik, KRISHAI",
+    hours: "45.5 hrs",
+    credentialId: "UC-615b3c7d-9c53-4090-a9b7-f0ddaaa9c4f7",
+    verifyUrl: "https://ude.my/UC-615b3c7d-9c53-4090-a9b7-f0ddaaa9c4f7",
+    summary: "Cyclic LangGraph state machines, persistent checkpointing, HITL gates & RAG routing."
+  },
+  {
+    id: "llmops",
+    rank: 8,
+    slug: "llmops",
+    category: "MLOps & LLMOps",
+    title: "LLMOps And AIOps Bootcamp With 8 End To End Projects",
+    instructor: "Sudhanshu Gusain, KRISHAI",
+    hours: "30 hrs",
+    credentialId: "UC-5eca5b89-3eb8-46c8-bba0-4690cbb2f4f3",
+    verifyUrl: "https://ude.my/UC-5eca5b89-3eb8-46c8-bba0-4690cbb2f4f3",
+    summary: "8 full LLMOps/AIOps builds with CI/CD automation, trace observability & prompt versioning."
+  },
+  {
+    id: "big-data-engineering",
+    rank: 9,
+    slug: "big-data-engineering",
+    category: "Data & Lakehouse",
+    title: "Big Data Engineering Bootcamp with GCP and Azure Cloud",
+    instructor: "Krish Naik, Mayank Aggarwal, KRISHAI",
+    hours: "74 hrs",
+    credentialId: "UC-93b7fd6f-08a6-4c49-8914-0e6f2cd0659e",
+    verifyUrl: "https://ude.my/UC-93b7fd6f-08a6-4c49-8914-0e6f2cd0659e",
+    summary: "PySpark, Kafka, Airflow, BigQuery & Azure Databricks Medallion Lakehouse engineering."
+  },
+  {
+    id: "gcp",
+    rank: 10,
+    slug: "gcp",
+    category: "Cloud & DevOps",
+    title: "GCP Professional Cloud Architect: Google Cloud Certification",
+    instructor: "Ranga Karanam, in28Minutes Official",
+    hours: "33.5 hrs",
+    credentialId: "UC-900276eb-8b7f-4503-9e3c-70b12431cbfb",
+    verifyUrl: "https://ude.my/UC-900276eb-8b7f-4503-9e3c-70b12431cbfb",
+    summary: "High-availability GKE, Cloud Run, VPC networking, Zero-Trust IAM & multi-region failover."
+  },
+];
+
 export const executiveBio = {
   name: "Kishor Kumar Paroi",
   handle: "KKP",
   role: "Principal AI Systems Architect • Distributed Data Platform Leader",
   tagline: "Bridging Mathematical Foundations with Production Cloud Scale",
-  founder: "Founder @ KoomAI ($24K MRR, WebRTC <120ms, C++ IPC)",
+  founder: "Founder @ Omnichannel AI Solutions (aisoln.biz) & KoomAI ($24K MRR)",
   education: "B.Sc. in Computer Science & Engineering @ RUET (Rank 483rd in Bangladesh)",
   competitive: "Codeforces Div-2 Rank 232 (Blue Coder) • 5★ CodeChef • 1000+ Algorithmic Solutions",
   location: "Dhaka, Bangladesh / Global Remote",
@@ -63,6 +205,8 @@ export const executiveBio = {
   institutionalEmail: "1703053@student.ruet.ac.bd",
   whatsapp: "+880 1724-714156",
   portfolioUrl: "https://kishor.tech",
+  certificatesUrl: "https://certificate.kishor.tech",
+  aisolnUrl: "https://aisoln.biz",
   macosUrl: "https://macos.kishor.tech",
   reinventUrl: "https://3d.kishor.tech",
   hackerUrl: "https://hacker.kishor.tech",
@@ -71,7 +215,7 @@ export const executiveBio = {
   linkedinUrl: "https://linkedin.com/in/kishor-kumar-paroi-b06344166",
   twitterUrl: "https://x.com/Mr_paroi",
   summary:
-    "Principal Systems Architect with 5+ years of engineering rigor spanning distributed polyglot microservices (Rust SIMD, Go, Python), multi-cloud Medallion Lakehouses (Snowflake, Databricks, PySpark, Delta Lake, dbt), and zero-trust autonomous agentic AI (LangGraph, FastMCP, NVIDIA NeMo Guardrails, vLLM Multi-LoRA). Specialized in scaling sub-0.5ms inference scoring and architecting fault-tolerant production ecosystems.",
+    "Principal Systems Architect with 5+ years of engineering rigor spanning distributed polyglot microservices (Rust SIMD, Go, Python), multi-cloud Medallion Lakehouses (Snowflake, Databricks, Apache Iceberg, PySpark, Delta Lake, dbt), and zero-trust autonomous agentic AI (LangGraph, FastMCP, NVIDIA NeMo Guardrails, vLLM Multi-LoRA). Backed by 34 audited credentials totaling 1,172.5 hours.",
 };
 
 export const productionMetrics = [

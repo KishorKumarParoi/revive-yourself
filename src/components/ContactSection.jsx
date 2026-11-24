@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { executiveBio } from '../constants/portfolioData'
+import LiveTelemetryCard from './LiveTelemetryCard'
 import { Mail, Phone, ExternalLink, Github, Linkedin, Twitter, Copy, Check, Send, ShieldCheck, Heart } from 'lucide-react'
 
 const ContactSection = () => {
@@ -211,12 +212,25 @@ const ContactSection = () => {
           </form>
         </div>
 
+        {/* Live Global System Telemetry Card */}
+        <LiveTelemetryCard />
+
         {/* Bottom Footer Bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-400 font-mono">
           <div>
             © 2026 <span className="text-white font-bold">Kishor Kumar Paroi</span>. Engineered with React 19, Three.js, GSAP & TailwindCSS v4.
           </div>
           <div className="flex flex-wrap items-center justify-center gap-3">
+            <a href="https://certificate.kishor.tech" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition flex items-center gap-1">
+              <span>🎓</span>
+              <span>34 Certs</span>
+            </a>
+            <span>•</span>
+            <a href="https://aisoln.biz" target="_blank" rel="noopener noreferrer" className="hover:text-sky-400 transition flex items-center gap-1">
+              <span>🚀</span>
+              <span>aisoln.biz</span>
+            </a>
+            <span>•</span>
             <a href="https://kishor.tech" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition flex items-center gap-1">
               <span>🏛️</span>
               <span>kishor.tech</span>

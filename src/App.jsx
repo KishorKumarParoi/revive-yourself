@@ -6,6 +6,7 @@ import HackerTerminal from './components/HackerTerminal'
 import ProjectsSection from './components/ProjectsSection'
 import ExperienceSection from './components/ExperienceSection'
 import DossierSection from './components/DossierSection'
+import CertificatesSection from './components/CertificatesSection'
 import SkillsSection from './components/SkillsSection'
 import HackerJourneySection from './components/HackerJourneySection'
 import ContactSection from './components/ContactSection'
@@ -37,6 +38,9 @@ const App = () => {
 
         {/* Production Dossier & 2-Page ATS Resume */}
         <DossierSection />
+
+        {/* 34 Verified Credentials & PDF Vault Showcase */}
+        <CertificatesSection />
 
         {/* Technical Arsenal & Core Pillars */}
         <SkillsSection />
